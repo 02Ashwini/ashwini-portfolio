@@ -52,9 +52,14 @@ export default function OtherProjects() {
               <div className="aspect-video rounded-lg overflow-hidden bg-surface-2 mb-6">
                 <ProjectVisual project={p} />
               </div>
-              <h3 className="font-display text-xl font-medium mb-1">
-                {p.name}
-              </h3>
+              <div className="flex items-center gap-3 mb-1">
+                <h3 className="font-display text-xl font-medium">{p.name}</h3>
+                {p.status && (
+                  <span className="mono-label !text-[0.62rem] border border-accent/40 rounded-full px-2 py-0.5">
+                    {p.status}
+                  </span>
+                )}
+              </div>
               <p className="text-sm text-accent mb-3">{p.tagline}</p>
               <p className="text-muted text-sm leading-relaxed mb-5">
                 {p.description}
@@ -92,7 +97,7 @@ export default function OtherProjects() {
                 )}
                 {!p.liveUrl && !p.githubUrl && (
                   <span className="text-sm text-muted italic">
-                    Private company project
+                    {p.note || "Private company project"}
                   </span>
                 )}
               </div>

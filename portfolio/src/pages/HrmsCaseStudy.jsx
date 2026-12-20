@@ -1,3 +1,4 @@
+import { useEffect } from "react";
 import { motion } from "framer-motion";
 import { Link } from "react-router-dom";
 import { FiArrowLeft, FiArrowUpRight, FiGithub, FiCheck } from "react-icons/fi";
@@ -12,6 +13,14 @@ const fade = {
 
 export default function HrmsCaseStudy() {
   const p = flagshipProject;
+
+  useEffect(() => {
+    const prev = document.title;
+    document.title = `${p.name} case study | Ashwini Bigha`;
+    return () => {
+      document.title = prev;
+    };
+  }, [p.name]);
 
   return (
     <main className="pt-32 pb-28 bg-grid">
@@ -47,6 +56,24 @@ export default function HrmsCaseStudy() {
             GitHub <FiGithub />
           </a>
         </div>
+
+        <motion.dl
+          {...fade}
+          className="grid sm:grid-cols-3 gap-6 mb-14 border-y border-line py-6"
+        >
+          <div>
+            <dt className="mono-label mb-1">Role</dt>
+            <dd className="text-sm text-ink">{p.role}</dd>
+          </div>
+          <div>
+            <dt className="mono-label mb-1">Portals</dt>
+            <dd className="text-sm text-ink">Admin and Employee, role-based</dd>
+          </div>
+          <div>
+            <dt className="mono-label mb-1">Hosting</dt>
+            <dd className="text-sm text-ink">Vercel, Render, MongoDB Atlas</dd>
+          </div>
+        </motion.dl>
 
         <motion.div {...fade} className="mb-16">
           <ProjectShowcase screenshots={p.screenshots} />

@@ -1,4 +1,5 @@
 import Hero from "../components/Hero";
+import Stats from "../components/Stats";
 import TrustedTech from "../components/TrustedTech";
 import FeaturedProject from "../components/FeaturedProject";
 import OtherProjects from "../components/OtherProjects";
@@ -13,6 +14,7 @@ export default function Home() {
   return (
     <>
       <Hero />
+      <Stats />
       <TrustedTech />
       <FeaturedProject />
       <OtherProjects />

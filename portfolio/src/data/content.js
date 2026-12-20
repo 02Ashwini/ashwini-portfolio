@@ -1,10 +1,11 @@
 export const profile = {
   name: "Ashwini Bigha",
-  role: "Frontend Engineer",
+  role: "Software Engineer",
   location: "Noida, Uttar Pradesh, India",
-  tagline: "Building scalable React & MERN applications that solve real business problems.",
+  relocation: "Open to relocation worldwide",
+  tagline: "Software engineer building React & MERN products for real business workflows.",
   subtext:
-    "2+ years engineering enterprise HR, document, and business-ops platforms — from secure authentication to production deployment.",
+    "2+ years shipping enterprise HR and business-ops features, from role-based auth to a deployed full-stack HRMS. M.Tech in Computer Science, Ramanujan Gold Medalist.",
   email: "ashwinibigha@gmail.com",
   linkedin: "https://www.linkedin.com/in/ashwini-bigha-a55522226",
   github: "https://github.com/02Ashwini",
@@ -39,6 +40,7 @@ export const flagshipProject = {
   ],
   liveUrl: "https://hrms-pro-five.vercel.app",
   githubUrl: "https://github.com/02Ashwini/HRMS-Pro",
+  role: "Sole developer: design, build and deployment",
   deployment: "Frontend on Vercel, backend on Render, database on MongoDB Atlas.",
 };
 
@@ -51,7 +53,6 @@ export const otherProjects = [
       "An intelligent document processing platform for keyword search, advanced filtering, editing, annotations, and commenting, built on PDF.js with OTP-based authentication for secure document access.",
     image: null,
     stack: ["React.js", "JavaScript", "PDF.js"],
-   
   },
   {
     name: "BeautIQ.ai",
@@ -61,7 +62,17 @@ export const otherProjects = [
       "A facial-scan intake flow for an AI skincare platform — capturing personal details, skin-allergy profiling, and a live camera capture step ahead of an AI-driven skin analysis.",
     image: "/projects/beautiq-cover.jpg",
     stack: ["React.js", "JavaScript", "AI/ML API"],
-   
+  },
+  {
+    name: "LifeVault",
+    slug: "lifevault",
+    status: "In progress",
+    tagline: "Personal document platform with AI",
+    description:
+      "A document platform in active development. Planned scope: secure storage, metadata and expiry tracking, AI classification, structured extraction, and document-grounded Q&A with source references.",
+    image: null,
+    note: "Under active development",
+    stack: ["React", "TypeScript", "Spring Boot", "FastAPI", "PostgreSQL", "LLM APIs"],
   },
 ];
 
@@ -82,14 +93,13 @@ export const experience = [
   {
     company: "Nine A Business Connect Pvt. Ltd.",
     role: "Frontend Developer",
-    period: "June 2024 — Present",
-    location: "Noida, India",
+    period: "Jun 2024 — Oct 2026",
+    location: "Indore, India (Remote)",
     points: [
-      "Engineered scalable enterprise web applications using React.js, Tailwind CSS, and Redux",
-      "Built reusable UI components that improved maintainability and accelerated feature delivery across multiple business modules",
-      "Integrated secure REST APIs for employee management, attendance, leave, payroll, dashboards, task tracking, and ticketing",
-      "Implemented JWT authentication, role-based authorization, and protected routes",
-      "Optimized frontend performance via lazy loading, memoization, and efficient state management",
+      "Delivered React and Redux features for enterprise web applications, covering implementation, API integration, debugging and releases",
+      "Built reusable UI components and integrated REST APIs across employee management, attendance, leave, payroll, dashboards, task tracking and helpdesk workflows",
+      "Implemented JWT authentication, role-based authorization and protected routes; applied lazy loading and memoization to improve rendering",
+      "Resolved defects with cross-functional teams, supported junior developers and took part in junior/intern technical interviews",
     ],
   },
   {
@@ -108,7 +118,7 @@ export const experience = [
 
 export const education = [
   { degree: "M.Tech, Computer Science", school: "Devi Ahilya Vishwavidyalaya (DAVV)", location: "Indore, India", year: "2023" },
-  { degree: "M.Sc, Computer Science", school: "Devi Ahilya Vishwavidyalaya (DAVV)", location: "Indore, India", year: "2021" },
+  { degree: "M.Sc, Computer Science", school: "Devi Ahilya Vishwavidyalaya (DAVV)", location: "Indore, India", year: "2020" },
   { degree: "B.Sc, Computer Science", school: "Devi Ahilya Vishwavidyalaya (DAVV)", location: "Indore, India", year: "2018" },
 ];
 
@@ -119,21 +129,29 @@ export const achievement = {
 };
 
 export const skills = {
-  Languages: ["JavaScript (ES6+)", "HTML5", "CSS3"],
-  Frontend: ["React.js", "Redux Toolkit", "Axios", "Tailwind CSS", "Material UI", "Bootstrap", "React Router"],
-  Backend: ["Node.js", "Express.js", "REST APIs"],
-  Database: ["MongoDB", "MySQL"],
-  Tools: ["Git", "GitHub", "Vite", "VS Code", "Postman", "PDF.js", "GSAP"],
+  Languages: ["JavaScript (ES6+)", "TypeScript", "HTML5", "CSS3", "Java", "Python"],
+  Frontend: ["React.js", "Redux Toolkit", "React Router", "Tailwind CSS", "Material UI", "Bootstrap", "Axios"],
+  Backend: ["Node.js", "Express.js", "REST APIs", "JWT auth", "Authorization middleware"],
+  Database: ["MongoDB", "MySQL", "PostgreSQL"],
+  Tools: ["Git", "GitHub", "Vite", "Postman", "PDF.js"],
   Deployment: ["Vercel", "Render", "MongoDB Atlas"],
+  "Learning (AI)": ["LLM API integration", "Prompt design", "Structured outputs", "RAG", "Embeddings & vector search"],
 };
 
 export const currentlyWorking = [
-  "Building HRMS-Pro v2",
-  "Learning advanced MERN architecture",
-  "Preparing for international React/MERN opportunities",
-  "Exploring AI-assisted Developer Workflows",
+  "Building LifeVault, an AI-assisted document platform",
+  "Learning LLM APIs, RAG and vector search",
+  "Preparing for international React/MERN roles",
 ];
 
 export const openTo = [
-  "Remote", "Hybrid", "Full-time", "Relocation", "Dubai", "Germany", "New Zealand",
+  "Remote", "Hybrid", "Full-time", "Relocation worldwide", "Dubai", "Germany", "New Zealand",
+  "Bangalore", "Hyderabad", "Pune", "Gurgaon", "Lucknow",
+];
+
+export const stats = [
+  { value: "2+", label: "Years in enterprise frontend" },
+  { value: "7", label: "Business modules shipped: employees, attendance, leave, payroll, dashboards, tasks, helpdesk" },
+  { value: "2", label: "Role-based portals in HRMS-Pro, built and deployed solo" },
+  { value: "Gold", label: "Medal, highest rank in M.Tech, from the President of India" },
 ];
