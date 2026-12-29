@@ -39,7 +39,7 @@ export default function OtherProjects() {
     <section className="py-16 border-t border-line">
       <div className="max-w-6xl mx-auto px-6">
         <p className="mono-label mb-10">More Projects</p>
-        <div className="grid md:grid-cols-2 gap-8">
+        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
           {otherProjects.map((p, i) => (
             <motion.div
               key={p.slug}

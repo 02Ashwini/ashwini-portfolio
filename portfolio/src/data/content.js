@@ -98,7 +98,8 @@ export const experience = [
     points: [
       "Delivered React and Redux features for enterprise web applications, covering implementation, API integration, debugging and releases",
       "Built reusable UI components and integrated REST APIs across employee management, attendance, leave, payroll, dashboards, task tracking and helpdesk workflows",
-      "Implemented JWT authentication, role-based authorization and protected routes; applied lazy loading and memoization to improve rendering",
+      "Implemented JWT authentication, role-based authorization and protected routes",
+      "Cut page load time from roughly 20s to roughly 7s across multiple projects through lazy loading, memoization and leaner state management",
       "Resolved defects with cross-functional teams, supported junior developers and took part in junior/intern technical interviews",
     ],
   },
@@ -133,8 +134,7 @@ export const skills = {
   Frontend: ["React.js", "Redux Toolkit", "React Router", "Tailwind CSS", "Material UI", "Bootstrap", "Axios"],
   Backend: ["Node.js", "Express.js", "REST APIs", "JWT auth", "Authorization middleware"],
   Database: ["MongoDB", "MySQL", "PostgreSQL"],
-  Tools: ["Git", "GitHub", "Vite", "Postman", "PDF.js"],
-  Deployment: ["Vercel", "Render", "MongoDB Atlas"],
+  "Tools & Deployment": ["Git & GitHub", "Vite", "Postman", "PDF.js", "Vercel", "Render", "MongoDB Atlas"],
   "Learning (AI)": ["LLM API integration", "Prompt design", "Structured outputs", "RAG", "Embeddings & vector search"],
 };
 
@@ -150,8 +150,18 @@ export const openTo = [
 ];
 
 export const stats = [
+  { value: "~65%", label: "Faster page loads, from roughly 20s to roughly 7s" },
   { value: "2+", label: "Years in enterprise frontend" },
   { value: "7", label: "Business modules shipped: employees, attendance, leave, payroll, dashboards, tasks, helpdesk" },
-  { value: "2", label: "Role-based portals in HRMS-Pro, built and deployed solo" },
   { value: "Gold", label: "Medal, highest rank in M.Tech, from the President of India" },
 ];
+
+export const about = {
+  photo: "/images/ashwini.webp",
+  heading: "The person behind the code.",
+  paragraphs: [
+    "I'm a software engineer from Noida with 2+ years of experience building React interfaces and the APIs behind them. I like turning busy business workflows, such as leave, attendance and payroll, into clear, reliable screens.",
+    "I designed, built and deployed HRMS-Pro on my own, from the database to the UI. Right now I'm building LifeVault and learning LLM APIs, RAG and vector search.",
+    "I hold an M.Tech in Computer Science and received the Ramanujan Gold Medal from the President of India. I'm looking for a team where I can keep growing, and I'm open to relocating.",
+  ],
+};

@@ -4,6 +4,7 @@ import TrustedTech from "../components/TrustedTech";
 import FeaturedProject from "../components/FeaturedProject";
 import OtherProjects from "../components/OtherProjects";
 import WhatIBuild from "../components/WhatIBuild";
+import About from "../components/About";
 import Experience from "../components/Experience";
 import Achievement from "../components/Achievement";
 import Skills from "../components/Skills";
@@ -19,6 +20,7 @@ export default function Home() {
       <FeaturedProject />
       <OtherProjects />
       <WhatIBuild />
+      <About />
       <Experience />
       <Achievement />
       <Skills />
